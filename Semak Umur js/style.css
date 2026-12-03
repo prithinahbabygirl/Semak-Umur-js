@@ -1,0 +1,64 @@
+body {
+    background-color: rgb(177, 122, 230);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: rgb(233, 130, 238);
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px gray;
+    width: 80%;
+    max-width: 500px;
+    padding: 20px;
+    margin: 10px;
+}
+
+.section {
+    padding: 10px;
+}
+
+h2 {
+    color: purple;
+}
+
+.form-group {
+    margin: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.btn {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: darkmagenta;
+}
+
+.menu-list {
+    margin: 15px;
+    padding: 10px;
+    background-color: lavender;
+    border-radius: 5px;
+}
+
+.result-box {
+    background-color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
